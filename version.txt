@@ -1,4 +1,4 @@
-code=13
-name=1.0.11
-apk=launcher-oto-1.0.11.apk
-sha256=397c878d6b7ab02c15675c8a481947af5a62ce84a18940ab2794fd9a3c5d3312
+code=14
+name=1.0.12
+apk=launcher-oto-1.0.12.apk
+sha256=71cf7acbc6a53f4cfe6087ffb687644e5c4fce4c47053ac483b346a5ac8a4c07
