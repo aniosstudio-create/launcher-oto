@@ -1,0 +1,4 @@
+code=9
+name=1.0.8
+apk=launcher-oto-1.0.8.apk
+sha256=47d2a35b0a24e9aa3d7976e2d12eb23a480da7fb1da25a3cf03530cca69bb663
